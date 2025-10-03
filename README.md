@@ -1,16 +1,30 @@
 ## Hi there 👋
+<h1 align="left">Hey 👋 What's up?</h1>
 
-<!--
-**BHARAT-R855/BHARAT-R855** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<p align="left">My name is  BHARAT KUMAR SAH and I'm from UPES DEHRADUN</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h2 align="left">I am currently in 1st year of college and gaining knowledge of c programming and cyber security.</h2>
+
+###
+
+<p align="left">✨ Creating bugs since ...<br>📚 I'm currently learning C<br>🎯 Goals: To become software Developer</p>
+
+###
+
+<h2 align="left">I code with</h2>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="amazonwebservices logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/anaconda/44A833" height="40" alt="anaconda logo"  />
+</div>
+
+###
